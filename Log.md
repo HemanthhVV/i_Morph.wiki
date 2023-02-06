@@ -1,0 +1,2 @@
+- Feb 6: Started the project on prediction using Statistical ML
+- Feb 6: Create this wiki
